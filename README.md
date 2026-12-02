@@ -21,7 +21,8 @@ flowchart TD
     I --> J["8. Deploy to Kubernetes / Minikube"]
     J --> K["9. OWASP ZAP Baseline Scan"]
 
-    K --> L["Security Reports and Analysis"]
+   K --> L["Security Reports and Analysis"]
+```
 
 
 ## Application
