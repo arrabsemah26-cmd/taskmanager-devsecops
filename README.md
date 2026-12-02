@@ -5,26 +5,15 @@ Spring Boot REST API for task management, delivered through a secured CI/CD pipe
 
 ## Architecture
 
-~~~
-GitHub (develop) -> Jenkins (poll every 2 min)
-  1. Checkout
-  2. Build and unit tests (Maven)
-  3. SonarQube analysis + Quality Gate
-  4. OWASP Dependency-Check (dependencies)
-  5. Docker build
-  6. Trivy image scan
-  7. Publish to Docker Hub
-  8. Deploy to Minikube (Kubernetes)
-  9. OWASP ZAP baseline scan (deployed app)
-~~~
-```mermaid
+The following diagram illustrates the automated DevSecOps pipeline implemented in this project.
 
+```mermaid
 flowchart TD
     A["GitHub - develop branch"] -->|"Polling every 2 minutes"| B["Jenkins CI/CD"]
 
     B --> C["1. Checkout"]
-    C --> D["2. Maven Build & Unit Tests"]
-    D --> E["3. SonarQube Analysis & Quality Gate"]
+    C --> D["2. Maven Build and Unit Tests"]
+    D --> E["3. SonarQube Analysis and Quality Gate"]
     E --> F["4. OWASP Dependency-Check"]
     F --> G["5. Docker Build"]
     G --> H["6. Trivy Image Scan"]
@@ -32,13 +21,7 @@ flowchart TD
     I --> J["8. Deploy to Kubernetes / Minikube"]
     J --> K["9. OWASP ZAP Baseline Scan"]
 
-    K --> L["Security Reports & Analysis"]
-
-    style A fill:#242938,color:#fff
-    style B fill:#D97706,color:#fff
-    style E fill:#2563EB,color:#fff
-    style H fill:#059669,color:#fff
-    style K fill:#7C3AED,color:#fff
+    K --> L["Security Reports and Analysis"]
 
 
 ## Application
