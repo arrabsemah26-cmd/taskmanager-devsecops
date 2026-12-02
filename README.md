@@ -17,6 +17,29 @@ GitHub (develop) -> Jenkins (poll every 2 min)
   8. Deploy to Minikube (Kubernetes)
   9. OWASP ZAP baseline scan (deployed app)
 ~~~
+```mermaid
+
+flowchart TD
+    A["GitHub - develop branch"] -->|"Polling every 2 minutes"| B["Jenkins CI/CD"]
+
+    B --> C["1. Checkout"]
+    C --> D["2. Maven Build & Unit Tests"]
+    D --> E["3. SonarQube Analysis & Quality Gate"]
+    E --> F["4. OWASP Dependency-Check"]
+    F --> G["5. Docker Build"]
+    G --> H["6. Trivy Image Scan"]
+    H --> I["7. Publish Image to Docker Hub"]
+    I --> J["8. Deploy to Kubernetes / Minikube"]
+    J --> K["9. OWASP ZAP Baseline Scan"]
+
+    K --> L["Security Reports & Analysis"]
+
+    style A fill:#242938,color:#fff
+    style B fill:#D97706,color:#fff
+    style E fill:#2563EB,color:#fff
+    style H fill:#059669,color:#fff
+    style K fill:#7C3AED,color:#fff
+
 
 ## Application
 
