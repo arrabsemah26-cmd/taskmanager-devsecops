@@ -24,6 +24,46 @@ flowchart TD
    K --> L["Security Reports and Analysis"]
 ```
 
+## Screenshots & Execution Results
+
+This section presents screenshots demonstrating the execution of the DevSecOps pipeline, Kubernetes deployment, and security analysis results.
+
+### 1. SonarQube Analysis
+
+SonarQube code quality analysis and Quality Gate results.
+
+![SonarQube Overview](docs/screenshots/sonarqube-overview.png)
+
+### 2. Jenkins CI/CD Pipeline
+
+Successful execution of all stages in the automated CI/CD pipeline.
+
+![Jenkins Pipeline](docs/screenshots/jenkins-pipeline.png)
+
+### 3. Jenkins Build Artifacts
+
+Security reports generated and archived during the pipeline execution.
+
+![Jenkins Build Artifacts](docs/screenshots/jenkins-build-artifacts.png)
+
+### 4. Kubernetes Deployment
+
+The Task Manager application pod running successfully, with its Kubernetes service exposed through NodePort.
+
+![Kubernetes Pods and Services](docs/screenshots/kubernetes-pods-services.png)
+
+### 5. Trivy Security Scan
+
+Trivy scan results showing zero detected vulnerabilities in the Docker image and application JAR.
+
+![Trivy Report](docs/screenshots/trivy-report.png)
+
+### 6. OWASP ZAP Security Scan
+
+OWASP ZAP baseline scan results showing no High or Medium risk alerts.
+
+![OWASP ZAP Report](docs/screenshots/zap-report.png)
+
 
 ## Application
 
