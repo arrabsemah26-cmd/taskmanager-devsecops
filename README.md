@@ -50,7 +50,7 @@ Security reports generated and archived during the pipeline execution.
 
 The Task Manager application pod running successfully, with its Kubernetes service exposed through NodePort.
 
-![Kubernetes Pods and Services](docs/screenshots/kubernetes-pods & services.png)
+![Kubernetes Pods and Services](docs/screenshots/kubernetes-pods-and-services.png)
 
 ### 5. Trivy Security Scan
 
